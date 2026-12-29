@@ -1,0 +1,8 @@
+{
+  "name": "mind-digital-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MIND Digital Studio website with Telegram lead delivery",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
